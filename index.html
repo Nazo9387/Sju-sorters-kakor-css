@@ -11,14 +11,31 @@
     <header id="hem">
         <h1>Sju sorters kakor</h1>
     </header>
-<!-- Huvudnavigation med tre länkar -->
+    
+<!-- Huvudnavigation med en utfällbar meny för de sju recepten -->
 <nav aria-label="Huvudnavigation">
   <ul>
     <li><a href="#hem">Hem</a></li>
-    <li><a href="#recept">Recept</a></li>
+
+    <li class="recept-val">
+      <details>
+        <summary>Recept</summary>
+        <ul>
+          <li><a href="#drommar">Drömmar</a></li>
+          <li><a href="#finska-pinnar">Finska pinnar</a></li>
+          <li><a href="#hallongrottor">Hallongrottor</a></li>
+          <li><a href="#kolasnittar">Kolasnittar</a></li>
+          <li><a href="#schackrutor">Schackrutor</a></li>
+          <li><a href="#chocolate-chip">Chocolate chip cookies</a></li>
+          <li><a href="#kokostoppar">Kokostoppar</a></li>
+        </ul>
+      </details>
+    </li>
+
     <li><a href="#om-kakorna">Om kakorna</a></li>
   </ul>
 </nav>
+
 
     <!-- Huvudinnehållet innehåller de sju recepten.
      Varje recept ligger i en egen article för att

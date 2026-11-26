@@ -175,6 +175,7 @@ main article ol {
   margin-bottom: 30px;
   border-left: 4px solid #8c4b2d;
   border-radius: 8px;
+  scroll-margin-top: 90px;
 }
 
 
@@ -213,7 +214,10 @@ main a:focus-visible {
 .recept-grid article {
   margin-bottom: 0;
 }
-
+/* Visar receptets rubrik under den fasta menyn */
+.recept-grid article {
+  scroll-margin-top: 90px;
+}
 /* Responsiv layout – en kolumn på små skärmar */
 @media (max-width: 700px) {
   .recept-grid {

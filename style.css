@@ -97,6 +97,14 @@ nav a:focus-visible {
   padding: 6px 10px;
 }
 
+/* Ändrar färg vid hovring och tangentbordsfokus */
+.recept-val summary:hover,
+.recept-val summary:focus-visible {
+  color: #8c4b2d;
+  text-decoration: underline;
+}
+
+/* Visar en tydlig ram vid tangentbordsfokus */
 .recept-val summary:focus-visible {
   outline: 2px solid #8c4b2d;
 }

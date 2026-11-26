@@ -1,0 +1,245 @@
+/* Grundläggande stil för hela webbsidan */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  background-color: #faf6f0;
+  color: #3d3028;
+}
+
+/* Sidhuvud – titel och bakgrundsbild */
+header {
+  background-color: #e9d9c9;
+  background-image: linear-gradient(
+    rgba(250, 246, 240, 0.55),
+    rgba(250, 246, 240, 0.55)
+  ), url("images/kakor-bakgrund.neu.jpg");
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+
+header h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: #3d3028;
+}
+
+/* Navigering – menyn stannar överst vid scrollning */
+nav {
+  background-color: #f3e7db;
+  text-align: center;
+  padding: 15px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* Ordnar menylänkarna om de ligger i en lista */
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Menylänkarnas utseende */
+nav a {
+  color: #3d3028;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 5px;
+}
+
+/* Länkarnas utseende vid hovring och tangentbordsfokus */
+nav a:hover,
+nav a:focus-visible {
+  color: #8c4b2d;
+  text-decoration: underline;
+}
+
+/* Huvudinnehåll – sidans bredd och marginaler */
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+/* Recept – utformning av varje kakrecept */
+main article {
+  background-color: #ffffff;
+  padding: 25px;
+  margin-bottom: 30px;
+  border: 1px solid #e9d9c9;
+  border-radius: 10px;
+}
+
+/* Receptbilder – storlek och utseende */
+main article img {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+/* Recept – rubriker och underrubriker */
+main article h2 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+  color: #6b4232;
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+/* Mindre rubriker inne i recepten */
+main article h3 {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  color: #6b4232;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+/* Recept – text och läsbarhet */
+main article p,
+main article li {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Recept – ingredienslistor och instruktioner */
+main article ul,
+main article ol {
+  padding-left: 25px;
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+/* Inledning – information om sju sorters kakor */
+#om-kakorna {
+  background-color: #f3e7db;
+  padding: 25px;
+  margin-bottom: 30px;
+  border-left: 4px solid #8c4b2d;
+  border-radius: 8px;
+}
+
+
+/* Liggande bild i inledningen */
+#om-kakorna img {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+
+/* Länkar i huvudinnehållet */
+main a {
+  color: #8c4b2d;
+  text-decoration: underline;
+}
+
+/* Länkar vid hovring och tangentbordsfokus */
+main a:hover,
+main a:focus-visible {
+  color: #3d3028;
+  text-decoration-thickness: 2px;
+}
+
+/* Receptlayout – två kolumner enligt wireframe */
+.recept-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Tar bort extra marginal mellan receptkorten */
+.recept-grid article {
+  margin-bottom: 0;
+}
+
+/* Responsiv layout – en kolumn på små skärmar */
+@media (max-width: 700px) {
+  .recept-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Rubrik ovanför de sju kakrecepten */
+#recept {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  color: #6b4232;
+  margin-bottom: 30px;
+}
+
+
+/* Sidfot – information längst ner på webbsidan */
+footer {
+  background-color: #593b2c;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px;
+  margin: 40px auto 30px;
+  width: calc(100% - 40px);
+  max-width: 1000px;
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+
+/* Text i sidfoten */
+footer p {
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Sidfot – rubrik för källförteckningen */
+footer h2 {
+  font-family: Georgia, serif;
+  font-size: 26px;
+  margin-bottom: 20px;
+  color:#ffffff;
+}
+
+/* Sidfot – lista med recept- och bildkällor */
+footer ul {
+  list-style: none;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0;
+  text-align: left;
+}
+
+/* Sidfot – avstånd mellan källorna */
+footer li {
+  margin-bottom: 12px;
+  overflow-wrap: anywhere;
+}
+
+
+/* Länkar i sidfoten */
+footer a {
+  color: #ffe6c7;
+  text-decoration: underline;
+}
+
+/* Länkar vid muspekaren */
+footer a:hover {
+  color: #ffffff;
+}
+
